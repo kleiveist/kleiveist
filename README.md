@@ -1,36 +1,36 @@
-# Hi, I'm Marcel 👋
+# 👋 Hi, I'm Marcel
 
-**Technician in Electrical Engineering / E&I / MSR — currently moving deeper into IT, software engineering and technical digitization.**
+**Electrical engineering technician focused on E&I / MSR, building practical software tools at the intersection of industrial technology and IT.**
 
-I build practical software tools, automation workflows and local-first applications with a strong focus on real-world technical problems, structured implementation and maintainable documentation.
+I develop local-first applications, automation workflows, CLI tools and technical documentation for real technical workflows.
 
-My background is not purely academic or purely software-based: I come from industrial electrical engineering, maintenance, commissioning, MSR planning and technical project work. Today I combine that experience with my ongoing studies in Business Informatics and my own software projects.
+My background combines industrial electrical engineering, maintenance, commissioning, MSR planning and technical project work with ongoing studies in Business Informatics and self-driven software practice.
 
 ---
 
-## 🔧 What I focus on
+## What I Focus On
 
-- Practical software tools for real workflows
 - Local-first desktop and productivity applications
 - Automation scripts and batch-processing pipelines
+- CLI tools and workflow utilities
 - Technical documentation, architecture notes and structured project workflows
-- Interfaces between industrial technology, processes and IT
+- Interfaces between industrial technology, operational processes and IT
 - Learning systems, knowledge tools and workflow-support applications
 
 ---
 
-## 🧠 Background
+## Background
 
-- Electrical engineering / E&I / MSR planning
-- Industrial maintenance and commissioning experience
+- Electrical engineering, E&I and MSR planning
+- Industrial maintenance, commissioning and troubleshooting
 - Signal and function testing
 - Technical documentation and structured problem analysis
-- Business Informatics student
+- Business Informatics studies
 - Self-driven software and IT project practice
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 `Python` · `TypeScript` · `JavaScript` · `HTML` · `CSS` · `PHP` · `C#` · `C / AVR`
@@ -49,61 +49,67 @@ My background is not purely academic or purely software-based: I come from indus
 
 ---
 
-## 📌 Selected Projects
+## Selected Projects
 
-### 🧠 FMDFlashcard
+### FMDFlashcard
 Local-first, Markdown-based flashcard app with learning modes and spaced repetition.
 
-**Focus:** Markdown workflow, local data, learning systems, desktop/productivity tooling  
+**Focus:** Markdown workflows, local data, learning systems, desktop and productivity tooling
+
 **Tech:** TypeScript, Python, CSS, documentation structure
 
 ---
 
-### 🏠 ImoCalc
+### ImoCalc
 Structured implementation blueprint for a web-based real-estate financing calculator.
 
-**Focus:** architecture, ticket-driven development, frontend/backend structure, validation flow  
+**Focus:** architecture, ticket-driven development, frontend/backend structure, validation flow
+
 **Tech:** React, Vite, TypeScript, FastAPI, Python CLI tooling, Tauri desktop tooling
 
 ---
 
-### 🖼️ ImagesExtract
+### ImagesExtract
 Modular Python toolbox for batch-processing large image sets.
 
-**Focus:** image conversion, folder automation, transparency handling, extraction, enhancement, logging  
+**Focus:** image conversion, folder automation, transparency handling, extraction, enhancement, logging
+
 **Tech:** Python, OpenCV, Pillow, NumPy
 
 ---
 
-### 🖥️ TauriTower / TauriTwoer
+### TauriTower / TauriTwoer
 Desktop porting and productization project targeting a Tauri 2 application with TypeScript and Canvas runtime.
 
-**Focus:** desktop architecture, porting workflow, build tooling, documentation  
+**Focus:** desktop architecture, porting workflow, build tooling, documentation
+
 **Tech:** Tauri 2, TypeScript, Canvas, Rust integration concept, Python tooling
 
 ---
 
-### 📝 VaultNote
+### VaultNote
 Documentation and product concept for a vault-based knowledge and task workspace.
 
-**Focus:** Markdown editing, YAML metadata, file navigation, command-driven workflows, local-first workspace design  
+**Focus:** Markdown editing, YAML metadata, file navigation, command-driven workflows, local-first workspace design
+
 **Tech:** Python, TypeScript, CSS, architecture documentation
 
 ---
 
-### 🎓 P25Flashcards2xml
+### P25Flashcards2xml
 Command-line toolkit for generating Brainyoo-compatible `.by2` flashcard files from structured text.
 
-**Focus:** parser logic, XML export, learning workflow automation, LaTeX support  
+**Focus:** parser logic, XML export, learning workflow automation, LaTeX support
+
 **Tech:** Python, XML generation, CLI workflow
 
 ---
 
-## 🎯 My current direction
+## Current Direction
 
 I am especially interested in roles and projects around:
 
-- technical software tools
+- technical software tooling
 - automation and internal workflow digitization
 - industrial IT / OT-IT interfaces
 - system-oriented software development
@@ -115,9 +121,9 @@ My goal is to build a strong bridge between hands-on industrial technology and p
 
 ---
 
-## 📈 What this profile represents
+## What This Profile Represents
 
-This GitHub profile is not only a collection of code experiments.  
+This GitHub profile is not only a collection of code experiments.
 It documents my transition from industrial electrical engineering into software, automation and IT-focused problem solving.
 
 I care about:
@@ -131,7 +137,6 @@ I care about:
 
 ---
 
-## 🤝 Contact
+## Contact
 
 Open to technical IT roles, industrial digitization topics, automation ideas and practical software-tool projects.
-ss
